@@ -113,10 +113,17 @@ A portable Windows cybersecurity toolkit for malware detection, threat hunting, 
 
 ---
 
-### 🔐 Burp Suite Security Labs
-Practical exercises covering HTTP requests/responses, Proxy, Repeater, Intruder, Scanner, authentication testing, and vulnerability analysis.
+### 🚗 RS Motors — Web Development, SEO & Penetration Testing
 
-➡️ [View Burp Suite Labs](#)
+Developed a complete automotive dealership website with dynamic vehicle inventory, an administrative dashboard, search engine optimization, and authorized web application security testing.
+
+**Development:** PHP • MySQL • JavaScript • HTML5 • CSS3
+
+**SEO:** Technical SEO • Local SEO • GEO • Search Console • Structured Data
+
+**Security:** Web Penetration Testing • OWASP Top 10 • SQL Injection • XSS • CSRF • Authentication Testing • Security Hardening
+
+🌐 [View Live Website](https://rsmotors.pk/)
 
 ---
 
