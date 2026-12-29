@@ -127,12 +127,77 @@ Developed a complete automotive dealership website with dynamic vehicle inventor
 
 ---
 
-### 🌐 Network Security Labs
-Cisco-based networking and security labs involving VLANs, ACLs, OSPF, DHCP, DNS, AAA, routing, switching, and network troubleshooting.
+### 🛡️ UsamaSec — Personal Cybersecurity Portfolio
 
-**Tools:** Cisco Packet Tracer • Wireshark • GNS3
+Designed and developed a personal cybersecurity portfolio showcasing penetration testing projects, digital forensics, network security, professional certifications, and security research.
 
-➡️ [View Network Security Labs](#)
+**Development:** PHP • MySQL • JavaScript • HTML5 • CSS3
+
+**SEO:** Technical SEO • Personal Branding • GEO • Search Engine Optimization
+
+**Security:** Web Application Security • Vulnerability Assessment • Security Hardening
+
+🌐 [View Live Website](https://www.usamasec.com/)
+
+---
+
+### 💻 MUG Technologies — Cybersecurity & IT Solutions
+
+Founded MUG Technologies to provide cybersecurity services, custom software development, network infrastructure solutions, and digital business transformation.
+
+**Cybersecurity:** Penetration Testing • Vulnerability Assessment • Digital Forensics • Network Security
+
+**Development:** Web Development • Desktop Applications • E-Commerce • Custom Software Solutions
+
+**Digital Services:** SEO • GEO • Digital Marketing • Corporate Branding
+
+**Products:** MUG Aegis • MUG Suite
+
+🌐 [Visit MUG Technologies](https://mugtechnologies.com/)
+
+---
+
+### 🧰 MUG Suite — Web Application Penetration Testing Toolkit
+
+A centralized cybersecurity toolkit designed to streamline authorized web application security assessments, reconnaissance, vulnerability assessment, and professional security reporting.
+
+**Capabilities:** Reconnaissance • Enumeration • Application Mapping • Vulnerability Assessment • Security Reporting
+
+**Focus:** Web Application Security • OWASP Top 10 • Security Automation • Penetration Testing
+
+🚧 **Status:** Under Development
+
+➡️ [View MUG Suite Repository](https://github.com/Muhammad-Usama-CS/MUG-Suite)
+
+---
+
+### 🧵 ApnaDarzi — Online Tailoring & E-Commerce Platform
+
+A multi-vendor digital marketplace connecting customers, professional tailors, and clothing brands through a unified online platform.
+
+**Features:** Online Tailor Booking • Fabric Marketplace • Custom Stitching • Order Management • Payment Management • Delivery Tracking
+
+**Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3 • Docker
+
+**Focus:** Full-Stack Development • E-Commerce • Database Management • Application Security
+
+🚧 **Status:** Under Development
+
+🌐 [Visit ApnaDarzi](https://apnadarzi.com/)
+
+---
+
+### 🏢 RACE International — Corporate Website & Digital Presence
+
+A corporate digital presence project focused on professional branding, business visibility, search engine optimization, and online client acquisition.
+
+**Services:** Website Development • Corporate Branding • LinkedIn Optimization • Digital Marketing
+
+**SEO:** Technical SEO • On-Page SEO • GEO • Search Engine Visibility
+
+**Focus:** Business Growth • Web Development • Online Reputation • Website Security
+
+🚧 **Status:** Under Development
 
 ---
 
