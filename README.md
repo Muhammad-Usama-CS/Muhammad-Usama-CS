@@ -227,8 +227,8 @@ A corporate digital presence project focused on professional branding, business 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" height="180" alt="GitHub Stats"/>
-  <img src="./profile/top-langs.svg" height="180" alt="Top Languages"/>
+  <img src="./profile/stats.svg" width="54%" alt="GitHub Stats"/>
+  <img src="./profile/top-langs.svg" width="41%" alt="Most Used Languages"/>
 </p>
 
 ---
