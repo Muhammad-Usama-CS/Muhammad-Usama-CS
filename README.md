@@ -89,7 +89,7 @@ I build hands-on security labs, practice vulnerability assessment, and document 
 
 ---
 
-## 🧪 Security Projects & Labs
+## 🧪 WORK
 
 ### 🌐 Web Application Penetration Testing
 Practical web security testing covering reconnaissance, enumeration, vulnerability discovery, exploitation, and reporting.
@@ -100,12 +100,16 @@ Practical web security testing covering reconnaissance, enumeration, vulnerabili
 
 ---
 
-### 💉 SQL Injection Security Lab
-Hands-on SQL Injection research and testing covering manual identification, payload testing, Burp Suite, and SQLMap.
+### 🛡️ MUG Aegis — Endpoint Security & Digital Forensics
 
-**Topics:** Error-Based SQLi • Union-Based SQLi • Boolean-Based SQLi • Time-Based SQLi
+A portable Windows cybersecurity toolkit for malware detection, threat hunting, incident response, forensic evidence collection, and security reporting.
 
-➡️ [View SQL Injection Lab](#)
+**Technologies:** C# • WPF • YARA • ClamAV • VirusTotal • PowerShell
+
+➡️ [View MUG Aegis Repository](https://github.com/Muhammad-Usama-CS/MUG-Aegis)
+
+⬇️ [Download Latest Release](https://github.com/Muhammad-Usama-CS/MUG-Aegis/releases/latest)
+
 
 ---
 
