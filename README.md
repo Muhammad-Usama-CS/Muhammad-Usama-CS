@@ -167,8 +167,6 @@ A centralized cybersecurity toolkit designed to streamline authorized web applic
 
 🚧 **Status:** Under Development
 
-➡️ [View MUG Suite Repository](https://github.com/Muhammad-Usama-CS/MUG-Suite)
-
 ---
 
 ### 🧵 ApnaDarzi — Online Tailoring & E-Commerce Platform
@@ -183,8 +181,6 @@ A multi-vendor digital marketplace connecting customers, professional tailors, a
 
 🚧 **Status:** Under Development
 
-🌐 [Visit ApnaDarzi](https://apnadarzi.com/)
-
 ---
 
 ### 🏢 RACE International — Corporate Website & Digital Presence
@@ -198,15 +194,6 @@ A corporate digital presence project focused on professional branding, business 
 **Focus:** Business Growth • Web Development • Online Reputation • Website Security
 
 🚧 **Status:** Under Development
-
----
-
-### 🕵️ Digital Forensics Labs
-Hands-on digital forensics investigations focused on evidence analysis, incident investigation, and forensic methodology.
-
-**Focus:** File Analysis • Network Analysis • Evidence Handling • Incident Investigation
-
-➡️ [View Digital Forensics Labs](#)
 
 ---
 
